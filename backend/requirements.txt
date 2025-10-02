@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+langchain
+faiss-cpu
+unstructured
+peft
+transformers
+whisper
+coqui-tts
+llava
+python-multipart
